@@ -2,7 +2,7 @@
 
 
  **Feature** :Registration 
-**Environment** :Windows 10 – chrome
+**Environment** :Windows 10 (24H2)– Chrome 158.0.8127.108 (64-bit)
  **Test date** :15 Dec 2026
 **Severity**: Medium 
 **Priority**:Medium 
