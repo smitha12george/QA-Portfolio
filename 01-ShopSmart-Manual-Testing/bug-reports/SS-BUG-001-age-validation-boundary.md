@@ -39,4 +39,6 @@ Registration should be completed, as the user is exactly 18 years old on the reg
 ## Additional Information
 The age check appears to exclude the 18th birthday itself .
 
+
 ## Attachment
+🎥 [Watch the video](./SS-BUG-001-screenshot.mp4)
