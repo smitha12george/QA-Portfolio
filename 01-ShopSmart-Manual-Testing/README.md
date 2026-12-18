@@ -35,8 +35,11 @@ This project demonstrates test planning, test design techniques, bug reporting a
 | Deliverable| Status |
 
 | Test plan | 🚧 In progress |
+
 | Test scenarios & test cases | 🚧 In progress |
+
 | [Bug reports](./bug-reports) | 🚧 In progress (1 bug reported) |
+
 | Test summary report | 🚧 Not started |
 
 ## 🐞 Bugs Found
