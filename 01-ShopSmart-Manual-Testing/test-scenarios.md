@@ -1,6 +1,6 @@
 # ShopSmart – Test Scenarios
 
-| ID             | Feature      | Test Scenario                                                                                                  | Priority  
+| ID              | Feature      | Test Scenario                                                                                                  | Priority  
 
 
 | TS-REG-01      | Registration | Verify registration with all valid data                                                                        | High   
