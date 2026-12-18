@@ -40,7 +40,7 @@ This project demonstrates test planning, test design techniques, bug reporting a
 | Test summary report | 🚧 Not started |
 
 ## 🐞 Bugs Found
-| ID                           | Title                                         | Feature                                               | Severity | Status |
+| ID                           | Title                                        | Feature                                               | Severity | Status |
 
 | [SS-BUG-001](./bug-reports/SS-BUG-001-age-validation-boundary.md) | Registration rejected on the user's 18th birthday | Registration | Medium     | Open |
 
