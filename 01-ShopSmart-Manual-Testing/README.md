@@ -32,7 +32,7 @@ This project demonstrates test planning, test design techniques, bug reporting a
 - Negative testing (invalid inputs, empty fields)
 
 ## 📂 Project Deliverables
-| Deliverable | Status |
+| Deliverable| Status |
 
 | Test plan | 🚧 In progress |
 | Test scenarios & test cases | 🚧 In progress |
