@@ -7,3 +7,10 @@
 | TS-REG-03 | Registration | Verify Date of Birth format validation | Medium |
 | TS-REG-04 | Registration | Verify minimum age rule (18 years) using boundary values | High |
 | TS-REG-05 | Registration | Verify name fields with invalid input (spaces only, numbers, special characters, very long text) | Medium |
+| TS-LOG-01 | Login | Verify login with valid email and password | High |
+| TS-LOG-02 | Login | Verify login with invalid credentials (wrong password, unregistered email) | High |
+| TS-LOG-03 | Login | Verify mandatory field validation (empty email/password) | High |
+| TS-LOG-04 | Login | Verify email format validation | Medium |
+| TS-LOG-05 | Login | Verify password field security (masking) | Medium |
+| TS-LOG-06 | Login | Verify behaviour after repeated failed login attempts | High |
+| TS-LOG-07 | Login | Verify logout and session handling | High |
