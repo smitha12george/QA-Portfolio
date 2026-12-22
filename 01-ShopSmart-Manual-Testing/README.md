@@ -5,48 +5,46 @@ Manual and exploratory testing of a demo e-commerce web application, covering ke
 This project demonstrates test planning, test design techniques, bug reporting and evidence collection.
 
 ## 🖥️ Application Under Test
-
-| **Application** | Practice Software Testing – "Toolshop" (demo online shop built for testing practice) |
+| Item | Details |
+|---|---|
+| **Application** | Practice Software Testing – "Toolshop", Sprint 5 (demo online shop built for testing practice) |
 | **URL** | https://practicesoftwaretesting.com |
 | **Type** | Web application (e-commerce) |
-| **Test environment** | Windows 10 24H2– Chrome 158.0.8127.108 (64-bit) |
+| **Test environment** | Windows 10 – Chrome 158.0.8127.108 (64-bit) |
 
 ## 🎯 Scope
-**In scope**
-- Registration & Login
-- Product search, filters and sorting
-- Product detail page
-- Cart
-- Checkout
-- My Account
-
-**Out of scope**
-- Performance and load testing
-- Security testing
-- Mobile app testing
+**In scope:** Registration & Login (completed) · Product search, filters and sorting · Product detail page · Cart · Checkout · My Account
+**Out of scope:** Performance/load testing · Security/penetration testing · Mobile app testing
 
 ## 🧪 Testing Techniques Used
 - Exploratory testing
-- Boundary value analysis
-- Equivalence partitioning
-- Negative testing (invalid inputs, empty fields)
+- Boundary value analysis (age rule, name length)
+- Equivalence partitioning (valid/invalid inputs and formats)
+- Negative testing (empty fields, invalid data, repeated failed logins)
 
 ## 📂 Project Deliverables
-| Deliverable| Status |
-
-| Test plan | 🚧 In progress |
-
-| Test scenarios & test cases | 🚧 In progress |
-
-| [Bug reports](./bug-reports) | 🚧 In progress (1 bug reported) |
-
+| Deliverable | Status |
+|---|---|
+| [Test plan](./test-plan.md) | ✅ Done |
+| [Test scenarios](./test-scenarios.md) | ✅ Registration & Login done |
+| [Registration test cases](./test-cases/registration-test-cases.md) | ✅ 15 executed |
+| [Login test cases](./test-cases/login-test-cases.md) | ✅ 10 executed |
+| [Bug reports](./bug-reports) | ✅ 2 bugs reported |
+| [Observations](./observations.md) | ✅ 4 observations |
 | Test summary report | 🚧 Not started |
 
 ## 🐞 Bugs Found
-| ID                           | Title                                        | Feature                                               | Severity | Status |
+| ID | Title | Feature | Severity | Status |
+|---|---|---|---|---|
+| [SS-BUG-001](./bug-reports/SS-BUG-001-age-validation-boundary.md) | Registration rejected on the user's 18th birthday | Registration | Medium | Open |
+| [SS-BUG-002](./bug-reports/SS-BUG-002-credentials-retained-after-logout.md) | Credentials remain in the login form after logout (browser Back) | Login / Logout | Medium | Open |
 
-
-| [SS-BUG-001](./bug-reports/SS-BUG-001-age-validation-boundary.md) | Registration rejected on the user's 18th birthday | Registration | Medium     | Open |
+## 📊 Test Summary (so far)
+| Feature | Executed | ✅ Pass | ⚠️ Pass with observation | ❌ Fail |
+|---|---|---|---|---|
+| Registration | 15 | 12 | 2 | 1 |
+| Login | 10 | 8 | 1 | 1 |
+| **Total** | **25** | **20** | **3** | **2** |
 
 ---
 *All testing was performed by me on a public demo application created for testing practice.*
