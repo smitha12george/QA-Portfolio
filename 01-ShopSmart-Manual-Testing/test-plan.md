@@ -52,8 +52,6 @@
 - Test summary report is completed.
 
 ## 7. Schedule
-| Activity | Planned dates |
-
 | Activity | Dates | Status |
 |---|---|---|
 | Exploration & test planning | Nov – 18 Dec 2026 | Done |
