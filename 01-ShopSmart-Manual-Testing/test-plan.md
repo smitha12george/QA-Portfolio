@@ -1,6 +1,6 @@
 # ShopSmart – Test Plan
-
-
+| Item | Details |
+|---|---|
 | **Project** | ShopSmart – E-commerce Manual Testing |
 | **Application under test** | Practice Software Testing – Toolshop (https://practicesoftwaretesting.com) |
 | **Prepared by** | Smitha George |
@@ -54,11 +54,13 @@
 ## 7. Schedule
 | Activity | Planned dates |
 
-| Exploration & test planning | [dates] |
-| Test scenarios & test cases | [dates] |
-| Test execution & bug reporting | [dates] |
-| API testing (Postman) | [dates] |
-| Test summary report | [dates] |
+| Activity | Dates | Status |
+|---|---|---|
+| Exploration & test planning | Nov – 18 Dec 2026 | Done |
+| Registration & Login: test design and execution | 14 – 30 Dec 2026 | Done |
+| Search, Product page, Cart, Checkout, My Account | From 30 Dec 2026 | In progress |
+| API testing (Postman) | After manual testing | Planned |
+| Test summary report | After all test execution | Planned |
 
 ## 8. Deliverables
 - Test plan (this document)
@@ -68,7 +70,7 @@
 
 ## 9. Risks & Mitigation
 | Risk | Impact | Mitigation |
-
+|---|---|---|
 | Demo site is down or changed | Testing delayed | Retest later; record the date/version tested |
 | Demo data is reset regularly | Test accounts/orders disappear | Recreate test data as needed; record test dates |
 | Date-dependent behaviour (e.g. age rules) | Results vary by test date | Record the test date and use relative dates in steps |
