@@ -21,3 +21,4 @@
 | TS-SRCH-05 | Filters | Verify filtering by one category and by several categories | High |
 | TS-SRCH-06 | Sorting | Verify sorting products by price | High |
 | TS-SRCH-07 | Sorting & Filters | Verify the sort order is kept when a filter is applied | Medium |
+| TS-SRCH-08 | Search & Filters | Verify that search and category filter work together | Medium |
