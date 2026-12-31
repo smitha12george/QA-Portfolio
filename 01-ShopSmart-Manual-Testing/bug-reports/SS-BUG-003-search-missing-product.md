@@ -37,7 +37,7 @@ Sledgehammer is included, as its name contains "hammer" and the search is not ca
 | Sledgehammer | 1 | Yes |
 | Sledge | 1 | Yes |
 | Ham | 7 | Yes |
-| Hamm | [6 |no |
+| Hamm | 6 | No |
 | Hamme | 6 | No |
 | Hammer | 6 | No |
 
