@@ -50,5 +50,5 @@ Customers searching for "Hammer" do not see every matching product, which could 
 - Related test case: [TC-SRCH-002](../test-cases/search-test-cases.md)
 
 ## Attachments
-- [Search result](./SS-BUG-003-search.png)
-- [Hammer category](./SS-BUG-003-category.png)
+- [Search result](./SS-BUG-003-search.mp4)
+- [Hammer category](./SS-BUG-003-category.mp4)
