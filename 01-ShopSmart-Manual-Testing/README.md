@@ -47,7 +47,7 @@ This project demonstrates test planning, test design techniques, bug reporting a
 | Registration | 15 | 12 | 2 | 1 |
 | Login | 10 | 8 | 1 | 1 |
 | Search, filters & sorting | 11 | 8 |2 | 1 |
-| **Total** | **36** | **27** | **6** | **3** |
+| **Total** | **36** | **28** | **5** | **3** |
 
 ---
 *All testing was performed by me on a public demo application created for testing practice.*
