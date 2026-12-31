@@ -31,7 +31,7 @@ This project demonstrates test planning, test design techniques, bug reporting a
 | [Login test cases](./test-cases/login-test-cases.md) | ✅ 10 executed |
 | [Search, filter & sorting test cases](./test-cases/search-test-cases.md) | ✅ 11 executed |
 | [Bug reports](./bug-reports) | ✅ 3 bugs reported |
-| [Observations](./observations.md) | ✅ 7 observations |
+| [Observations](./observations.md) | ✅ 6 observations |
 | Test summary report | 🚧 Not started |
 
 ## 🐞 Bugs Found
@@ -46,7 +46,7 @@ This project demonstrates test planning, test design techniques, bug reporting a
 |---|---|---|---|---|
 | Registration | 15 | 12 | 2 | 1 |
 | Login | 10 | 8 | 1 | 1 |
-| Search, filters & sorting | 11 | 7 | 3 | 1 |
+| Search, filters & sorting | 11 | 8 |2 | 1 |
 | **Total** | **36** | **27** | **6** | **3** |
 ---
 *All testing was performed by me on a public demo application created for testing practice.*
