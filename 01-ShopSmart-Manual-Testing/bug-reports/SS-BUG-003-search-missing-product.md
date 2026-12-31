@@ -52,3 +52,4 @@ Customers searching for "Hammer" do not see every matching product, which could 
 ## Attachments
 - [Search result](./SS-BUG-003-search.mp4)
 - [Hammer category](./SS-BUG-003-category.mp4)
+- Inconsistent results: searching "Hammer" shows 6 products, but ticking the category filter for hammers on the same results page increases this to 7, including Sledgehammer. A filter should never add results.
