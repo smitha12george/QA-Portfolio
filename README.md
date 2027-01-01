@@ -37,7 +37,7 @@ I focus on testing from the user's point of view and writing clear, reproducible
 | # | Project | What it shows | Status |
 |---|---|---|---|
 | 01 | [ShopSmart – Manual Testing](./01-ShopSmart-Manual-Testing) | Test plan, test cases, bug reports, test summary | 🚧 In progress |
-| 02 | [API Testing with Postman](./02-API-Testing-Postman) | API requests, collections, assertions | 🚧 In progress |
+| 02 | [API Testing with Postman](./02-API-Testing-Postman) | 6 API test cases, Postman collection, 12 automatic checks | ✅ Done |
 | 03 | [Jira Bug Tracking](./03-Jira-Bug-Tracking) | Bug tickets, workflow, board | 🚧 In progress |
 | 04 | [AI-Assisted Testing](./04-AI-Assisted-Testing) | Prompts for testing + human review | 🚧 In progress |
 | 05 | [Crowdtesting Experience](./05-Crowdtesting-Experience) | Real-world testing on the Test IO platform | 🚧 In progress |
