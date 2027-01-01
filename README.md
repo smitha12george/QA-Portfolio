@@ -12,7 +12,7 @@ I focus on testing from the user's point of view and writing clear, reproducible
 | **Testing types** | Manual testing, exploratory testing, functional testing, regression testing, UAT |
 | **Test design** | Test plans, test scenarios, test cases, boundary value analysis, equivalence partitioning |
 | **Bug reporting** | Clear, reproducible bug reports with steps, actual/expected results, severity & evidence |
-| **API testing** | Postman (requests, collections, environments, basic assertions) |
+| **API testing** | Postman (requests, collections, variables, basic test scripts) |
 | **Tools** | Jira, Postman, GitHub, screen recording tools |
 | **AI-assisted testing** | Prompt engineering for test case and bug report drafting, with human review |
 | **Methodologies** | Agile / Scrum, STLC, bug life cycle |
@@ -21,7 +21,7 @@ I focus on testing from the user's point of view and writing clear, reproducible
 
 ## 🎓 Education
 
-- Master of Computer Applications (MCA)Madurai Kamaraj University (2001)
+- Master of Computer Applications (MCA), Madurai Kamaraj University (2001)
 ---
 
 ## 🏅 Certifications & Badges
