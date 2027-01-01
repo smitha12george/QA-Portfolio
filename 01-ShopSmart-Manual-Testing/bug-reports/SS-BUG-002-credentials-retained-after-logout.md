@@ -11,7 +11,7 @@
 | **Severity** | Medium |
 | **Priority** | High |
 | **Status** | Open |
-| **Reproducibility** | 2 of 5 attempts – occurs from the 4th login/logout cycle onwards in the same browser session |
+| **Reproducibility** | Intermittent – 1 of 3 attempts (21 Dec) and 2 of 5 attempts (22 Dec, on the 4th and 5th cycles) |
 
 ## Title
 Email and password remain filled in the login form after logout when the browser Back button is used
