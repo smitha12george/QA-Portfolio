@@ -57,7 +57,7 @@
 | Exploration & test planning | Nov – 18 Dec 2026 | Done |
 | Registration & Login: test design and execution | 14 – 30 Dec 2026 | Done |
 | Search, Product page, Cart, Checkout, My Account | From 30 Dec 2026 | In progress |
-| API testing (Postman) | After manual testing | Planned |
+| API testing (Postman) | 31 Dec 2026 – 1 Jan 2027 | Done |
 | Test summary report | After all test execution | Planned |
 
 ## 8. Deliverables
