@@ -6,7 +6,7 @@ API tests for the Toolshop demo shop (https://api.practicesoftwaretesting.com), 
 | File | What it shows |
 |---|---|
 | [API test cases](./api-test-cases.md) | 6 test cases with expected and actual results |
-| [Postman collection](./ShopSmart-API-Testing.postman_collection.json) | 6 requests with 12 automatic checks |
+| [Postman collection](./ShopSmart%20%E2%80%93%20API%20Testing.postman_collection.json) | 6 requests with 12 automatic checks |
 | [Run results](./collection-run-results.JPG) | Screenshot of the full run |
 
 ## Results (1 Jan 2027)
