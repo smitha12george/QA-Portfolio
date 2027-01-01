@@ -48,8 +48,10 @@ Customers searching for "Hammer" do not see every matching product, which could 
 - The Hammer category filter shows 7 products, including Sledgehammer.
 - No written requirement for search matching is available; the intended rule should be confirmed with the product team.
 - Related test case: [TC-SRCH-002](../test-cases/search-test-cases.md)
+- Inconsistent results: searching "Hammer" shows 6 products, but ticking the category filter for hammers on the same results page increases this to 7, including Sledgehammer. A filter should never add results.
+- API check (Postman, 1 Jan 2027): GET /products/search?q=hammer also returns 6 products without Sledgehammer, which suggests the problem is in the backend search, not the website.
 
 ## Attachments
 - [Search result](./SS-BUG-003-search.mp4)
 - [Hammer category](./SS-BUG-003-category.mp4)
-- Inconsistent results: searching "Hammer" shows 6 products, but ticking the category filter for hammers on the same results page increases this to 7, including Sledgehammer. A filter should never add results.
+
